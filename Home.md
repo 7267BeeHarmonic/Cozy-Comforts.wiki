@@ -2,4 +2,5 @@ Welcome to **Cozy Comforts** this mod is a camping mod aimed at providing new ga
 
 ![](https://pbs.twimg.com/media/E-SCgtvXEAEVrJh?format=png&name=small)
 
-here are some articles to help you on your camping jorney
+here are some articles to help you on your camping journey
+* How to use water bottle
