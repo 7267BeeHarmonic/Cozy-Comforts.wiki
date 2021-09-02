@@ -1,4 +1,4 @@
-![](https://pbs.twimg.com/media/E-UEuotVUAUZVqe?format=png&name=1000x1000)
+   ![](https://pbs.twimg.com/media/E-UEuotVUAUZVqe?format=png&name=9000x9000)
 
 Welcome to **Cozy Comforts** this mod is a camping mod aimed at providing new gadgets and gear for your camping experience.
 
