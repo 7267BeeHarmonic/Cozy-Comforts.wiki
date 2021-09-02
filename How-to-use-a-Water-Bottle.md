@@ -1,0 +1,1 @@
+To use a water bottle you have shift and right-click water if you want to fill it all the way, then to pour the water you just unshift and you right-click the ground. The max amount of water you can carry with a water bottle is 3 doses, I suggest only making one because if you have more than one in your and you use them from right-left they have a chance of disappearing ._.
