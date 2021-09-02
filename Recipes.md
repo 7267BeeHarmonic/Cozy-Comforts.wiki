@@ -25,7 +25,7 @@ Here are some recipes to get your camping experience ready
 ![](https://pbs.twimg.com/media/E-UE-xuVEAAXAwA?format=jpg&name=small)
 
 
-* Apple Jam Jam & Sweet Berry Jam Sandwich
+* Apple Jam & Sweet Berry Jam Sandwich
 
 ![](https://pbs.twimg.com/media/E-UE2XOUYAE0WC9?format=jpg&name=small)
 
