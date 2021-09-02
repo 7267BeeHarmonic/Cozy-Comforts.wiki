@@ -3,6 +3,7 @@
 ## Welcome to **Cozy Comforts** this mod is a camping mod aimed at providing new gadgets and gear for your camping experience.
 
 ***
+Cozy Comforts was made for one of SystemZee's ModExibition, it was made by myself and i only had about 1 week to complete it so don't expect quality 😞 but  i hope it is at least good enough to use once 😄 
 
 ![](https://pbs.twimg.com/media/E-SCgtvXEAEVrJh?format=png&name=small)
 
