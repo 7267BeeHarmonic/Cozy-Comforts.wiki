@@ -13,5 +13,5 @@ Here are some articles to help you on your camping journey:
 * [How to use a cooking pot](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/How-to-use-a-Cooking-Pot)
 
 **Recipes**
-* [Sandwich Recipes](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Recipes)
+* [Sandwich Recipes](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Sandwich-Recipes)
 
