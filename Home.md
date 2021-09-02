@@ -7,7 +7,11 @@
 Cozy Comforts was made for one of SystemZee's ModExibition, it was made by myself and i only had about 1 week to complete it so don't expect quality 😞 but  i hope it is at least good enough to use once 😄 
 
 Here are some articles to help you on your camping journey:
+
+**Tools**
 * [How to use a water bottle](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/How-to-use-a-Water-Bottle)
 * [How to use a cooking pot](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/How-to-use-a-Cooking-Pot)
+
+**Recipes**
 * [Sandwich Recipes](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Recipes)
 
