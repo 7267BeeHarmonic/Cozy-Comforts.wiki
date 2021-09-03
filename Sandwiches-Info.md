@@ -2,6 +2,11 @@
 
 NOTE: All of these effects don't stack if you eat more than The same one 😄 
 
+To make a Sandwich you need any [Jam](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Jam-Info) & 2 pieces of bread, you can also create stronger sandwiches with more than 1 [Jam](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Jam-Info) jar, you can make [Jam](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Jam-Info) by collecting berries or apples and surrounding them around a [Jar](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Jar)
+
+***
+
+
 A Blue Berry Jam Sandwich gives you 23 seconds of strength
 * **Blue Berry Jam Sandwich Recipe**
 
