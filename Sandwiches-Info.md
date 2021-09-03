@@ -1,5 +1,7 @@
 ## Here are some recipes to get your camping experience ready
 
+NOTE: All of these effects don't stack if you eat more than The same one 😄 
+
 A Blue Berry Jam Sandwich gives you 23 seconds of strength
 * **Blue Berry Jam Sandwich Recipe**
 
