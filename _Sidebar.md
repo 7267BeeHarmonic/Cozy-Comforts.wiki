@@ -1,7 +1,7 @@
 ## Main Menu
 * [Home](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki)
 ## Blocks
-* [Carved Pumpkin](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Carved-Pumpkin-Info)
+* [Designed Carved Pumpkin](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Carved-Pumpkin-Info)
 ## Items
 * [Sandwiches](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Sandwiches-Info)
 * [Jam](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Jam-Info)
