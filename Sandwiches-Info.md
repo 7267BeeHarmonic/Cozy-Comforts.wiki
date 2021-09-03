@@ -1,53 +1,46 @@
-Here are some recipes to get your camping experience ready
+## Here are some recipes to get your camping experience ready
 
-* Blue Berry Jam Sandwich Recipe
+A Blue Berry Jam Sandwich gives you 23 seconds of strength
+* **Blue Berry Jam Sandwich Recipe**
 
 ![](https://pbs.twimg.com/media/E-UCBnoVEAciSn_?format=jpg&name=small)
 
 
 ***
 
-
-* Sweet Berry Jam Sandwich Recipe
+A Sweet Berry Jam Sandwich gives you 23 seconds of Regeneration
+* **Sweet Berry Jam Sandwich Recipe**
 
 ![](https://pbs.twimg.com/media/E-UCIhQVEAEfbQ9?format=jpg&name=small)
 
 
 ***
 
-
-* Apple Jam Sandwich Recipe
+An Apple Jam Sandwich gives you 23 seconds of Resistance
+* **Apple Jam Sandwich Recipe**
 
 ![](https://pbs.twimg.com/media/E-UCRMoUcAIJmuo?format=jpg&name=small)
 
 
 ***
 
-
-* Apple Jam & Blueberry Jam Sandwich Recipe
+An Apple Jam & Blueberry Jam Sandwich gives you 29 seconds of Resistance & Strength
+* **Apple Jam & Blueberry Jam Sandwich Recipe**
 
 ![](https://pbs.twimg.com/media/E-UCWmmUcAIZLxr?format=jpg&name=small)
 
 
 ***
 
-
-* Sweet Berry Jam & Blue Berry Jam Sandwich Recipe
+A Sweet Berry Jam & Blueberry Jam Sandwich gives you 29 seconds of Regeneration & Strength
+* **Sweet Berry Jam & Blue Berry Jam Sandwich Recipe**
 
 ![](https://pbs.twimg.com/media/E-UE-xuVEAAXAwA?format=jpg&name=small)
 
 
 ***
 
-
-* Apple Jam & Sweet Berry Jam Sandwich Recipe
+An Apple Jam & Blueberry Jam Sandwich gives you 29 seconds of Regeneration & Strength
+* **Apple Jam & Sweet Berry Jam Sandwich Recipe**
 
 ![](https://pbs.twimg.com/media/E-UE2XOUYAE0WC9?format=jpg&name=small)
-
-
-***
-
-
-* Blue Berry Jam & Apple Jam Sandwich Recipe
-
-![](https://pbs.twimg.com/media/E-UCWmmUcAIZLxr?format=jpg&name=small)
