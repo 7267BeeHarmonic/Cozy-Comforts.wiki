@@ -4,7 +4,7 @@
 
 
 
-Cozy Comforts was made for one of SystemZee's ModExibition, it was made by myself and i only had about 1 week to complete it so don't expect quality 😞 but  i hope it is at least good enough to use once 😄 
+Cozy Comforts was made for one of SystemZee's ModExibition, it was made by myself and i only had about 1 week to complete it so don't expect a lot from it 😞 but  i hope it is at least good enough to use once 😄 
 
 Here are some articles to help you on your camping journey:
 
