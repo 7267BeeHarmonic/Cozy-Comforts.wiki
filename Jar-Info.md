@@ -9,3 +9,5 @@ You can fill these jars with fruit like apples, blue berries, or sweet berries t
 
 
 ***
+## Trivia
+It was planned that the jar & jam jar was going to be placeable, but it was scrapped because of time constraites.
