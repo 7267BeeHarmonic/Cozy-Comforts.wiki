@@ -1,3 +1,4 @@
+![](https://pbs.twimg.com/media/E-o3uZBXMAg1bpl?format=jpg&name=medium)
 
 ## Trivia
 It was first planned to add poison berries, they would have been the 3rd berry added into cozy comforts but this was scrapped because it didn't really fit with the mod.
