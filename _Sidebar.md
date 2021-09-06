@@ -2,6 +2,7 @@
 * [Home](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki)
 ## Blocks
 * [Designed Carved Pumpkin](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Carved-Pumpkin-Info)
+* [Smooth Wood](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Smooth-Wood-Info)
 ## Items
 * [Sandwiches](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Sandwiches-Info)
 * [Jam](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Jam-Info)
