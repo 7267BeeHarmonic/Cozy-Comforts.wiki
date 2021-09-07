@@ -8,6 +8,7 @@ Cozy Comforts was made for one of SystemZee's ModExibition, it was made by mysel
  
 I'm also currently waiting to be able to update the mod to 1.17 - 1.17.1 because the currently it cannot be done well because some features are missing at the moment 😄
 
+
 Here are some articles to help you on your camping journey:
 
 **Tools**
