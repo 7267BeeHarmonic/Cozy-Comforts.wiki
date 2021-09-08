@@ -1,3 +1,5 @@
+To place down a Jam jar you have to shift and right-click the ground ( this works with every jam jar ) and if you break the Jam jar a Jam jar will be dropped.
+
 * Blue Berry Jam Jar Recipe
 
 ![](https://pbs.twimg.com/media/E-UFGRiVgAc-nSd?format=jpg&name=small)
