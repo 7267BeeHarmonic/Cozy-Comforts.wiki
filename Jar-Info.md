@@ -4,7 +4,7 @@ To place down a Jam jar/ jar you have to shift and right-click the ground ( this
 
 ***
 
-You can fill these jars with fruit like apples, blue berries, or sweet berries to create jam jars, with jam jars you can create sandwiches that give you special potion effects like resistance, strength, and regeneration. To place down a jar you have to shift and right-click the ground and if you break the jar a jar will be dropped.
+You can fill these jars with fruit like apples, blueberries, black raspberries,  or sweetberries to create jam jars, with jam jars you can create sandwiches that give you special potion effects like resistance, strength, and regeneration. To place down a jar you have to shift and right-click the ground and if you break the jar a jar will be dropped.
 
 ***
 
