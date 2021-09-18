@@ -4,7 +4,7 @@
 
 
 
-Cozy Comforts was made for one of SystemZee's ModExibition, it was made by myself and i only had about 1 week to complete it so don't expect a lot from it 😞 but  i hope it is at least good enough to use once 😄,
+Cozy Comforts was made for one of SystemZee's ModExibition, it was made by myself and i only had about 1 week to complete it so don't expect a lot from it 😞 but i hope it was enjoyable to use 😄,
  
 I'm also currently waiting to be able to update the mod to 1.17 - 1.17.1 because the currently it cannot be done well because some features are missing at the moment 😄
 
