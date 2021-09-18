@@ -52,4 +52,4 @@ An Apple Jam & Blueberry Jam Sandwich gives you 29 seconds of Regeneration & Str
 ![](https://pbs.twimg.com/media/E-UE2XOUYAE0WC9?format=jpg&name=small)
 
 ## Trivia
-I was working on golden jam it would have been made from golden apples, it would give you the effect of eating a golden apple but it would be way better. it would need 8 golden apples surrounding a jar. the effects would be the golden apples effect X8 but it was scrapped because of time constraints, i hope to be able to finish this in the future.
+
