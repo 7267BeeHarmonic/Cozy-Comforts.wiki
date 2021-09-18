@@ -8,4 +8,3 @@ to use a cooking pot you need enough ingredients to make a soup/ stew, you just 
 [Step By Step video to use a Cooking Pot](https://twitter.com/SeasonCookie1/status/1433569349353213953)
 
 ## Trivia
-It was firstly planned to create carrot soup, but because of time constraints, it was scrapped. Part of it is still in the game you just have to use the command /give @s cozy_comforts:carrot_soup
