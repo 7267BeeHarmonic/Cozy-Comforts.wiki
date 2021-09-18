@@ -1,5 +1,9 @@
 ## Here are some recipes to get your camping experience ready
 
+To place down a Sandwich you have to shift and right-click the ground ( this works with every Sandwich, except for the Combo Sandwiches ) and if you break the Sandwich a Sandwich of the same type will be dropped. There are Sandwiches Models because they would be a greater way to decorate Kitchens, Homes, And Houses and add that little bit of detail to complete a build.
+***
+
+
 NOTE: All of these effects don't stack if you eat more than The same one 😄 
 
 To make a Sandwich you need any [Jam](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Jam-Info) & 2 pieces of bread, you can also create stronger sandwiches with more than 1 [Jam](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Jam-Info) jar, you can make [Jam](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Jam-Info) by collecting berries or apples and surrounding them around a [Jar](https://github.com/7267BeeHarmonic/Cozy-Comforts/wiki/Jar)
