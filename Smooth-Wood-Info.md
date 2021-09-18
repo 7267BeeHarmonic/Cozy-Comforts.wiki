@@ -10,3 +10,5 @@ smooth wood was intended as another option you could use to decorate wood planks
 
 
 ![](https://pbs.twimg.com/media/E-o42I9XEAI7BS7?format=jpg&name=small) 
+
+## Trivia
