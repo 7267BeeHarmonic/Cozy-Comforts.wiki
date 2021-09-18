@@ -11,6 +11,9 @@ You can fill these jars with fruit like apples, blueberries, black raspberries, 
 
 * **Jar Recipe**
 
+
 ![](https://pbs.twimg.com/media/E-cgSbkXIAADAow?format=jpg&name=small)
+
+## Trivia
 
 
