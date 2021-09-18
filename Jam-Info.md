@@ -28,3 +28,5 @@ you break the Jam jar a Jam jar will be dropped.
 * Apple Jam Jar Recipe
 
 ![](https://pbs.twimg.com/media/E-UjbfSXMAMQ8zg?format=jpg&name=small)
+
+## Trivia
