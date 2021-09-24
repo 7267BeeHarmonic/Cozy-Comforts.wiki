@@ -1,7 +1,7 @@
 
 ![](https://pbs.twimg.com/media/E-2IMGHXoAAouZk?format=jpg&name=900x900)
 
-To place down a Jam jar you have to shift and right-click the ground
+To place down a Jam jar you have to crouch and right-click the ground
 `` ( this works with every jam jar ) and if 
 you break the Jam jar a Jam jar will be dropped.
 
