@@ -1,6 +1,6 @@
 ## Here are some recipes to get your camping experience ready
 
-To place down a Sandwich you have to shift and right-click the ground ( this works with every Sandwich, except for the Combo Sandwiches ) and if you break the Sandwich a Sandwich of the same type will be dropped. There are Sandwiches Models because they would be a greater way to decorate Kitchens, Homes, And Houses and add that little bit of detail to complete a build.
+To place down a Sandwich you have to crouch and right-click the ground ( this works with every Sandwich, except for the Combo Sandwiches ) and if you break the Sandwich a Sandwich of the same type will be dropped. There are Sandwiches Models because they would be a greater way to decorate Kitchens, Homes, And Houses and add that little bit of detail to complete a build.
 ***
 
 
